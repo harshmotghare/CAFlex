@@ -1,0 +1,154 @@
+
+@media (max-width: 900px) {
+    .First-container {
+        flex-direction: column;
+    }
+    .header, .Menu {
+        width: 100%;
+        height: 8vh;
+        font-size: 1.1em;
+    }
+    .Hero {
+        height: 30vh;
+        font-size: 1.2em;
+    }
+    .Third-container {
+        flex-direction: column;
+    }
+    .third-right, .Third-left {
+        width: 100%;
+        height: 20vh;
+        font-size: 1em;
+    }
+    .white, .upper, .lower {
+        height: 33%;
+        font-size: 1em;
+    }
+    .fouth {
+        height: 12vh;
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 600px) {
+    .First-container {
+        flex-direction: column;
+    }
+    .header, .Menu {
+        width: 100%;
+        height: 7vh;
+        font-size: 1em;
+    }
+    .Hero {
+        height: 20vh;
+        font-size: 1em;
+    }
+    .Third-container {
+        flex-direction: column;
+    }
+    .third-right, .Third-left {
+        width: 100%;
+        height: 15vh;
+        font-size: 0.95em;
+    }
+    .white, .upper, .lower {
+        height: 33%;
+        font-size: 0.95em;
+    }
+    .fouth {
+        height: 10vh;
+        font-size: 0.95em;
+    }
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.First-container{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    box-sizing: border-box;
+}
+.header{
+    background-color: black;
+    color: white;
+    width: 20%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Menu{
+    background-color: red;
+    color: white;
+    width: 80%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.second{
+    width: 100%;
+}
+.Hero{
+    height: 50vh;
+    background-color: blue;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Third-container{
+    width: 100%;
+    display: flex;
+}
+.third-right{
+    width: 50%;
+    height: 30vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Third-left{
+    width: 50%;
+    height: 30vh;
+    display: flex;
+    flex-direction: column;
+}
+.white{
+    width: 100%;
+    height: 50%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.upper{
+    height: 50%;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.fouth{
+    width: 100%;
+    background-color: yellow;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: 20vh;
+}
+.lower {
+    height: 50%;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
